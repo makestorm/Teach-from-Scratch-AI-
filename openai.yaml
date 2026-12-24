@@ -1,0 +1,4 @@
+interface:
+  display_name: "从零讲懂一个概念"
+  short_description: "从学习者熟悉的问题出发，讲清关键推理，再换个情境检验理解"
+  default_prompt: "请用 $teach-from-scratch 教我理解加权平均数。我会算普通平均数，想知道什么时候不能直接把两个平均数再平均。"
